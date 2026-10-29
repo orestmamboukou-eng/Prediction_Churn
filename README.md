@@ -70,14 +70,14 @@ Les trois modèles classent presque de la même façon : le choix de la part de 
    pip install -r requirements.txt
    ```
 2. Placer `churn.csv` dans le même dossier que le notebook (ou modifier la variable `FICHIER_CSV`).
-3. Ouvrir `Prediction_du_Churn_corrige_etape3.ipynb` dans Jupyter ou VS Code et exécuter les cellules dans l'ordre.
+3. Ouvrir `Prediction_du_Churn.ipynb` dans Jupyter ou VS Code et exécuter les cellules dans l'ordre.
 4. Le dossier `modele_churn/` (modèle et métadonnées) est créé automatiquement. Le fichier `.pickle` doit être regénéré avec la version de statsmodels installée chez vous.
 
 ## Structure du dépôt
 
 ```
 .
-├── Prediction_du_Churn_corrige.ipynb   # notebook complet
+├── Prediction_du_Churn.ipynb   # notebook complet
 ├── churn.csv                                   # données (à placer, voir section Données)
 ├── requirements.txt
 ├── README.md
