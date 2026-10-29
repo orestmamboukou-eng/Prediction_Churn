@@ -77,7 +77,7 @@ Les trois modèles classent presque de la même façon : le choix de la part de 
 
 ```
 .
-├── Prediction_du_Churn_corrige_etape3.ipynb   # notebook complet
+├── Prediction_du_Churn_corrige.ipynb   # notebook complet
 ├── churn.csv                                   # données (à placer, voir section Données)
 ├── requirements.txt
 ├── README.md
