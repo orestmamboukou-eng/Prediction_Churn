@@ -12,10 +12,7 @@ Auteur : MAMBOUKOU, ISSEA-CEMAC, ISE3 (voie Data Science et Marketing)
 - **Résultat principal** : AUC de 0,834 sur le jeu de test pour la régression logistique ; les modèles d'arbres font un peu mieux (0,839 à 0,841), mais l'écart n'est pas clairement distinguable du hasard.
 
 ## Données
-
-Jeu de données public de churn télécoms, 7 043 lignes. Source et licence : [à compléter].
-Aucune donnée d'une entreprise réelle n'est utilisée.
-
+Base publique IBM Telco Customer Churn (IBM Sample Data, disponible sur Kaggle), 7 043 lignes. Il s'agit d'un jeu de données d'exemple : aucune donnée d'une entreprise réelle n'est utilisée.
 ## Démarche
 
 1. **Qualité des données** : conversion de `TotalCharges`, suppression des 11 lignes manquantes (0,16 %).
