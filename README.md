@@ -2,7 +2,7 @@
 
 Projet de modélisation de l'attrition client : identifier les clients susceptibles de quitter l'opérateur et comprendre les facteurs associés au départ, afin d'orienter des actions de rétention.
 
-Auteur : [ton nom], ISSEA-CEMAC, ISE3 (voie Data Science et Marketing)
+Auteur : MAMBOUKOU, ISSEA-CEMAC, ISE3 (voie Data Science et Marketing)
 
 ## Résumé
 
